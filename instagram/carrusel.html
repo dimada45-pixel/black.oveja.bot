@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Black Oveja Carrusel</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#07080a; --panel:#111318; --line:#23262e;
+    --ink:#f2f3f5; --mute:#8b909c;
+    --green:#3dff9a; --red:#ff4d6d; --amber:#ffc24b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#222;font-family:'Space Grotesk',sans-serif;color:var(--ink)}
+  .slide{
+    width:1080px;height:1350px;position:relative;overflow:hidden;
+    background:var(--bg);padding:96px 88px;display:flex;flex-direction:column;
+    margin:0 auto 40px;
+  }
+  .slide::before{ /* grid sutil */
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+    background-size:90px 90px;opacity:.35;
+    mask-image:radial-gradient(ellipse at 70% 20%,#000 0%,transparent 75%);
+  }
+  .slide>*{position:relative}
+  .top{display:flex;justify-content:space-between;align-items:center;font-family:'JetBrains Mono',monospace;font-size:26px;color:var(--mute);letter-spacing:.04em}
+  .brand{display:flex;align-items:center;gap:14px;color:var(--ink);font-weight:700}
+  .dot{width:14px;height:14px;border-radius:50%;background:var(--green);box-shadow:0 0 18px var(--green)}
+  .kicker{font-family:'JetBrains Mono',monospace;color:var(--green);font-size:30px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:28px}
+  h1{font-size:132px;line-height:.92;font-weight:700;letter-spacing:-.03em}
+  h2{font-size:92px;line-height:.98;font-weight:700;letter-spacing:-.025em}
+  .g{color:var(--green)} .r{color:var(--red)}
+  p.lead{font-size:42px;line-height:1.3;color:#c9ccd3;max-width:860px}
+  .mid{flex:1;display:flex;flex-direction:column;justify-content:center}
+  .foot{display:flex;justify-content:space-between;align-items:center;font-family:'JetBrains Mono',monospace;font-size:26px;color:var(--mute)}
+  .swipe{color:var(--ink);display:flex;align-items:center;gap:12px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:40px 44px}
+  .mono{font-family:'JetBrains Mono',monospace}
+  .pill{display:inline-block;padding:10px 22px;border-radius:999px;border:2px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:30px;margin-right:14px}
+</style>
+</head>
+<body>
+
+<!-- 1 · PORTADA -->
+<section class="slide" id="s1">
+  <div class="top"><span class="brand"><span class="dot"></span>BLACK OVEJA</span><span>01 / 06</span></div>
+  <div class="mid">
+    <svg width="100%" height="300" viewBox="-14 0 968 300" style="margin-bottom:56px">
+      <defs><linearGradient id="fg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3dff9a" stop-opacity=".35"/><stop offset="1" stop-color="#3dff9a" stop-opacity="0"/></linearGradient></defs>
+      <path d="M0 230 L80 210 L150 240 L230 170 L300 190 L380 120 L450 150 L540 90 L610 130 L700 60 L780 85 L860 30 L940 20 L940 300 L0 300Z" fill="url(#fg)"/>
+      <path d="M0 230 L80 210 L150 240 L230 170 L300 190 L380 120 L450 150 L540 90 L610 130 L700 60 L780 85 L860 30 L940 20" fill="none" stroke="#3dff9a" stroke-width="6" stroke-linejoin="round"/>
+      <circle cx="940" cy="20" r="12" fill="#3dff9a"/>
+    </svg>
+    <div class="kicker">// Trading AI · Cripto</div>
+    <h1>La oveja<br>negra del<br><span class="g">trading.</span></h1>
+    <p class="lead" style="margin-top:44px">Un bot que lee el mercado de cripto en tiempo real y opera por ti, sin emociones.</p>
+  </div>
+  <div class="foot"><span>BTC · ETH · BNB</span><span class="swipe">Desliza →</span></div>
+</section>
+
+<!-- 2 · QUÉ ES -->
+<section class="slide" id="s2">
+  <div class="top"><span class="brand"><span class="dot"></span>BLACK OVEJA</span><span>02 / 06</span></div>
+  <div class="mid">
+    <div class="kicker">// ¿Qué es?</div>
+    <h2>Mientras el rebaño duda, <span class="g">el bot decide.</span></h2>
+    <div style="display:grid;gap:26px;margin-top:64px">
+      <div class="card" style="display:flex;gap:34px;align-items:center"><span class="mono g" style="font-size:52px;font-weight:700">01</span><span style="font-size:40px">Datos en vivo de <b>Binance</b></span></div>
+      <div class="card" style="display:flex;gap:34px;align-items:center"><span class="mono g" style="font-size:52px;font-weight:700">02</span><span style="font-size:40px">Analiza el mercado <b>cada 3 segundos</b></span></div>
+      <div class="card" style="display:flex;gap:34px;align-items:center"><span class="mono g" style="font-size:52px;font-weight:700">03</span><span style="font-size:40px">Compra y vende <b>con reglas, no con miedo</b></span></div>
+    </div>
+  </div>
+  <div class="foot"><span>Bitcoin · Ethereum · BNB</span><span class="swipe">Desliza →</span></div>
+</section>
+
+<!-- 3 · ESTRATEGIA RSI -->
+<section class="slide" id="s3">
+  <div class="top"><span class="brand"><span class="dot"></span>BLACK OVEJA</span><span>03 / 06</span></div>
+  <div class="mid">
+    <div class="kicker">// La estrategia</div>
+    <h2>Todo gira alrededor del <span class="g">RSI.</span></h2>
+    <p class="lead" style="margin-top:30px;font-size:36px">El índice de fuerza relativa mide si una cripto está sobrevendida o sobrecomprada (0–100).</p>
+    <div class="card" style="margin-top:56px;padding:52px 44px">
+      <div style="position:relative;height:56px;border-radius:999px;overflow:hidden;display:flex">
+        <div style="width:40%;background:var(--green)"></div>
+        <div style="width:20%;background:#2a2e37"></div>
+        <div style="width:40%;background:var(--red)"></div>
+      </div>
+      <div class="mono" style="display:flex;justify-content:space-between;font-size:28px;color:var(--mute);margin-top:16px;position:relative">
+        <span>0</span><span style="position:absolute;left:40%;transform:translateX(-50%)">40</span><span style="position:absolute;left:60%;transform:translateX(-50%)">60</span><span>100</span>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px">
+        <div><div class="mono g" style="font-size:34px;font-weight:700">RSI &lt; 40</div><div style="font-size:52px;font-weight:700;margin-top:6px">→ COMPRA</div></div>
+        <div style="text-align:right"><div class="mono r" style="font-size:34px;font-weight:700">RSI &gt; 60</div><div style="font-size:52px;font-weight:700;margin-top:6px">→ VENTA</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Ventana RSI: 14 velas de 1 min</span><span class="swipe">Desliza →</span></div>
+</section>
+
+<!-- 4 · EL PANEL -->
+<section class="slide" id="s4">
+  <div class="top"><span class="brand"><span class="dot"></span>BLACK OVEJA</span><span>04 / 06</span></div>
+  <div class="mid">
+    <div class="kicker">// El panel</div>
+    <h2>Todo a la vista,<br><span class="g">en una pantalla.</span></h2>
+    <div class="card" style="margin-top:56px;padding:32px">
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+        <div style="background:#0b0c10;border-radius:16px;padding:20px"><div class="mono" style="font-size:20px;color:var(--mute)">PRECIO</div><div style="font-size:34px;font-weight:700;margin-top:6px">$ BTC</div></div>
+        <div style="background:#0b0c10;border-radius:16px;padding:20px"><div class="mono" style="font-size:20px;color:var(--mute)">RSI</div><div style="font-size:34px;font-weight:700;margin-top:6px" class="g">0–100</div></div>
+        <div style="background:#0b0c10;border-radius:16px;padding:20px"><div class="mono" style="font-size:20px;color:var(--mute)">BALANCE</div><div style="font-size:34px;font-weight:700;margin-top:6px">USDT</div></div>
+        <div style="background:#0b0c10;border-radius:16px;padding:20px"><div class="mono" style="font-size:20px;color:var(--mute)">PnL</div><div style="font-size:34px;font-weight:700;margin-top:6px" class="g">+/-</div></div>
+      </div>
+      <svg viewBox="0 0 840 300" width="100%" style="margin-top:24px;background:#0b0c10;border-radius:16px">
+        <g stroke-width="4">
+          <!-- velas -->
+          <g id="c"></g>
+        </g>
+        <path d="M30 210 C120 200 170 190 240 170 S380 150 440 160 S580 120 640 100 S760 80 810 70" fill="none" stroke="#ffc24b" stroke-width="5"/>
+        <!-- candles -->
+        <line x1="60" y1="170" x2="60" y2="250" stroke="#ff4d6d"/><rect x="48" y="190" width="24" height="44" fill="#ff4d6d"/>
+        <line x1="120" y1="180" x2="120" y2="250" stroke="#3dff9a"/><rect x="108" y="195" width="24" height="40" fill="#3dff9a"/>
+        <line x1="180" y1="150" x2="180" y2="220" stroke="#3dff9a"/><rect x="168" y="165" width="24" height="40" fill="#3dff9a"/>
+        <line x1="240" y1="140" x2="240" y2="210" stroke="#ff4d6d"/><rect x="228" y="155" width="24" height="35" fill="#ff4d6d"/>
+        <line x1="300" y1="150" x2="300" y2="230" stroke="#ff4d6d"/><rect x="288" y="170" width="24" height="45" fill="#ff4d6d"/>
+        <line x1="360" y1="160" x2="360" y2="240" stroke="#3dff9a"/><rect x="348" y="175" width="24" height="45" fill="#3dff9a"/>
+        <line x1="420" y1="120" x2="420" y2="200" stroke="#3dff9a"/><rect x="408" y="135" width="24" height="45" fill="#3dff9a"/>
+        <line x1="480" y1="110" x2="480" y2="180" stroke="#ff4d6d"/><rect x="468" y="125" width="24" height="35" fill="#ff4d6d"/>
+        <line x1="540" y1="100" x2="540" y2="170" stroke="#3dff9a"/><rect x="528" y="115" width="24" height="40" fill="#3dff9a"/>
+        <line x1="600" y1="70" x2="600" y2="150" stroke="#3dff9a"/><rect x="588" y="85" width="24" height="50" fill="#3dff9a"/>
+        <line x1="660" y1="60" x2="660" y2="130" stroke="#ff4d6d"/><rect x="648" y="75" width="24" height="35" fill="#ff4d6d"/>
+        <line x1="720" y1="40" x2="720" y2="120" stroke="#3dff9a"/><rect x="708" y="55" width="24" height="45" fill="#3dff9a"/>
+        <line x1="780" y1="25" x2="780" y2="95" stroke="#3dff9a"/><rect x="768" y="35" width="24" height="45" fill="#3dff9a"/>
+      </svg>
+      <div class="mono" style="display:flex;gap:28px;font-size:22px;color:var(--mute);margin-top:16px;padding-left:6px">
+        <span><span class="g">■</span> Velas en vivo</span><span><span style="color:var(--amber)">■</span> EMA 20</span><span>■ Historial de operaciones</span>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Inicia / detén el bot con un clic</span><span class="swipe">Desliza →</span></div>
+</section>
+
+<!-- 5 · MODO SIMULACIÓN -->
+<section class="slide" id="s5">
+  <div class="top"><span class="brand"><span class="dot"></span>BLACK OVEJA</span><span>05 / 06</span></div>
+  <div class="mid">
+    <div class="kicker">// Sin riesgo</div>
+    <h2>Empieza con<br><span class="g mono" style="font-size:150px;letter-spacing:-.04em">$1.000</span><br>virtuales.</h2>
+    <p class="lead" style="margin-top:44px">El bot opera en <b style="color:var(--ink)">modo simulación</b>: pruebas la estrategia con datos reales del mercado, sin poner tu dinero en juego.</p>
+    <div style="margin-top:48px"><span class="pill">Datos reales</span><span class="pill">Dinero ficticio</span><span class="pill g" style="border-color:var(--green)">0 riesgo</span></div>
+  </div>
+  <div class="foot"><span>Aprende antes de arriesgar</span><span class="swipe">Desliza →</span></div>
+</section>
+
+<!-- 6 · CTA -->
+<section class="slide" id="s6">
+  <div class="top"><span class="brand"><span class="dot"></span>BLACK OVEJA</span><span>06 / 06</span></div>
+  <div class="mid">
+    <div class="kicker">// Únete al rebaño negro</div>
+    <h1 style="font-size:120px">Deja de seguir<br>al rebaño.<br><span class="g">Síguenos.</span></h1>
+    <div class="card" style="margin-top:64px;display:grid;gap:30px;font-size:40px">
+      <div style="display:flex;align-items:center;gap:26px"><span class="mono g" style="font-weight:700;width:48px;flex:none">♥</span><span>Guarda este post</span></div>
+      <div style="display:flex;align-items:center;gap:26px"><span class="mono g" style="font-weight:700;width:48px;flex:none">✎</span><span>Comenta <b class="g">"BOT"</b> si quieres verlo en acción</span></div>
+      <div style="display:flex;align-items:center;gap:26px"><span class="mono g" style="font-weight:700;width:48px;flex:none">↗</span><span>Compártelo con tu amigo trader</span></div>
+    </div>
+  </div>
+  <div class="foot" style="font-size:20px;line-height:1.4"><span style="max-width:900px">Contenido educativo. No es asesoría financiera. Operar cripto conlleva riesgo.</span></div>
+</section>
+
+</body>
+</html>

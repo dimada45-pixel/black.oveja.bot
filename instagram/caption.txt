@@ -1,0 +1,18 @@
+🐑🖤 La oveja negra del trading ya está aquí.
+
+Black Oveja Trading AI es un bot que lee el mercado de cripto en tiempo real (BTC, ETH y BNB) y decide por ti, con reglas en lugar de emociones:
+
+📉 RSI por debajo de 40 → COMPRA
+📈 RSI por encima de 60 → VENTA
+
+Todo desde un panel en vivo: precio, RSI, balance, PnL, velas con EMA 20 e historial de operaciones.
+
+Y lo mejor: arranca en modo simulación con $1.000 virtuales. Datos reales, dinero ficticio, cero riesgo. 🧪
+
+👉 Comenta "BOT" si quieres verlo en acción
+💾 Guarda este post
+📲 Compártelo con tu amigo trader
+
+⚠️ Contenido educativo. No es asesoría financiera. Operar cripto conlleva riesgo.
+
+#trading #cripto #bitcoin #ethereum #bnb #tradingbot #binance #rsi #analisistecnico #criptomonedas #inteligenciaartificial #python #blackoveja
